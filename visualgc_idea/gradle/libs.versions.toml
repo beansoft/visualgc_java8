@@ -1,0 +1,21 @@
+[versions]
+# libraries
+junit = "4.13.2"
+junitJupiter = "5.11.4"
+junitPlatform = "1.11.4"
+assertj = "3.26.3"
+
+# plugins
+intelliJPlatform = "2.20.1"
+changelog = "2.5.0"
+
+[libraries]
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter", version.ref = "junitJupiter" }
+junit-platform-launcher = { group = "org.junit.platform", name = "junit-platform-launcher", version.ref = "junitPlatform" }
+junit-vintage-engine = { group = "org.junit.vintage", name = "junit-vintage-engine", version.ref = "junitJupiter" }
+assertj = { group = "org.assertj", name = "assertj-core", version.ref = "assertj" }
+
+[plugins]
+intelliJPlatform = { id = "org.jetbrains.intellij.platform", version.ref = "intelliJPlatform" }
+changelog = { id = "org.jetbrains.changelog", version.ref = "changelog" }
